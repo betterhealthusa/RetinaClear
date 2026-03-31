@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Retina Clear – Official Site | Supplement for Healthy Eyes</title>
+<meta
+      name="description"
+      content="Experience the power of plant-based nutrients that help maintain night vision, strengthen eye tissues, and support lifelong eye health with Retina Clear."
+/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;1,500&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --navy: #0a1628;
+    --deep: #0d1f3c;
+    --teal: #0e7c7b;
+    --teal-light: #12a09e;
+    --gold: #c9a84c;
+    --gold-light: #e8c96d;
+    --cream: #f5f0e8;
+    --white: #ffffff;
+    --text: #1a2a3a;
+    --muted: #6b7c8d;
+    --border: rgba(201,168,76,0.25);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'DM Sans',sans-serif;
+    background:var(--navy);
+    color:var(--white);
+    overflow-x:hidden;
+  }
+
+  /* ── NAVBAR ── */
+  nav{
+    position:fixed;top:0;left:0;width:100%;z-index:1000;
+    padding:0 5%;
+    display:flex;align-items:center;justify-content:space-between;
+    height:70px;
+    background:rgba(10,22,40,0.95);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--border);
+  }
+  .logo{
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.6rem;font-weight:700;
+    color:var(--gold);letter-spacing:1px;
+  }
+  .logo span{color:var(--white);}
+  .nav-links{display:flex;gap:2rem;align-items:center;list-style:none;}
+  .nav-links a{
+    color:rgba(255,255,255,0.8);text-decoration:none;
+    font-size:0.9rem;font-weight:500;letter-spacing:0.5px;
+    transition:color 0.3s;
+  }
+  .nav-links a:hover{color:var(--gold);}
+  .nav-cta{
+    background:var(--gold);color:var(--navy)!important;
+    padding:0.55rem 1.4rem;border-radius:4px;
+    font-weight:600!important;transition:background 0.3s!important;
+  }
+  .nav-cta:hover{background:var(--gold-light)!important;}
+  .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;}
+  .hamburger span{width:24px;height:2px;background:var(--white);border-radius:2px;transition:0.3s;}
+
+  /* ── HERO ── */
+  .hero{
+    min-height:100vh;
+    display:flex;align-items:center;
+    position:relative;
+    overflow:hidden;
+    padding-top:70px;
+  }
+  .hero-bg{
+    position:absolute;inset:0;
+    background:radial-gradient(ellipse 80% 70% at 60% 50%, rgba(14,124,123,0.18) 0%, transparent 70%),
+              radial-gradient(ellipse 50% 50% at 20% 80%, rgba(201,168,76,0.12) 0%, transparent 60%),
+              linear-gradient(135deg,#0a1628 0%,#0d1f3c 50%,#071420 100%);
+  }
+  .hero-grid{
+    position:absolute;inset:0;
+    background-image:
+      linear-gradient(rgba(201,168,76,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,168,76,0.04) 1px, transparent 1px);
+    background-size:60px 60px;
+  }
+  .hero-inner{
+    position:relative;z-index:2;
+    max-width:1200px;margin:0 auto;
+    padding:0 5%;
+    display:grid;grid-template-columns:1fr 1fr;
+    gap:4rem;align-items:center;
+    width:100%;
+  }
+  .hero-tag{
+    display:inline-block;
+    background:rgba(201,168,76,0.15);
+    border:1px solid rgba(201,168,76,0.4);
+    color:var(--gold);
+    font-size:0.75rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;
+    padding:0.4rem 1rem;border-radius:20px;
+    margin-bottom:1.5rem;
+    animation:fadeUp 0.8s ease both;
+  }
+  .hero h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(2.8rem,5vw,4.4rem);
+    font-weight:700;line-height:1.1;
+    margin-bottom:1.5rem;
+    animation:fadeUp 0.8s ease 0.1s both;
+  }
+  .hero h1 em{
+    font-style:italic;color:var(--teal-light);
+  }
+  .hero p{
+    color:rgba(255,255,255,0.72);
+    line-height:1.8;font-size:1.05rem;
+    margin-bottom:2rem;
+    animation:fadeUp 0.8s ease 0.2s both;
+  }
+  .hero-btns{
+    display:flex;gap:1rem;flex-wrap:wrap;
+    animation:fadeUp 0.8s ease 0.3s both;
+  }
+  .btn-primary{
+    background:linear-gradient(135deg,var(--gold),var(--gold-light));
+    color:var(--navy);font-weight:700;
+    padding:0.9rem 2.2rem;border-radius:5px;
+    text-decoration:none;font-size:1rem;
+    transition:transform 0.2s,box-shadow 0.2s;
+    box-shadow:0 4px 20px rgba(201,168,76,0.4);
+    display:inline-block;
+  }
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(201,168,76,0.5);}
+  .btn-secondary{
+    border:1px solid rgba(255,255,255,0.3);
+    color:var(--white);
+    padding:0.9rem 2.2rem;border-radius:5px;
+    text-decoration:none;font-size:1rem;
+    transition:border-color 0.2s,background 0.2s;
+    display:inline-block;
+  }
+  .btn-secondary:hover{border-color:var(--gold);background:rgba(201,168,76,0.08);}
+  .hero-stats{
+    display:flex;gap:2rem;margin-top:2.5rem;
+    animation:fadeUp 0.8s ease 0.4s both;
+  }
+  .hero-stat h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:2.2rem;font-weight:700;color:var(--gold);
+  }
+  .hero-stat p{font-size:0.8rem;color:rgba(255,255,255,0.55);margin-top:2px;}
+
+  .hero-visual{
+    display:flex;align-items:center;justify-content:center;
+    animation:fadeIn 1s ease 0.3s both;
+    position:relative;
+  }
+  .hero-visual::before{
+    content:'';position:absolute;
+    width:340px;height:340px;border-radius:50%;
+    background:radial-gradient(circle,rgba(14,124,123,0.2) 0%,transparent 70%);
+    animation:pulse 4s ease-in-out infinite;
+  }
+  .hero-bottle{
+    width:100%;max-width:420px;
+    filter:drop-shadow(0 30px 60px rgba(14,124,123,0.35));
+    position:relative;z-index:2;
+    animation:float 6s ease-in-out infinite;
+    border-radius:16px;
+  }
+  .floating-badge{
+    position:absolute;
+    background:var(--navy);border:1px solid var(--gold);
+    border-radius:12px;padding:0.8rem 1.2rem;
+    text-align:center;z-index:3;
+  }
+  .floating-badge.left{top:20%;left:-10%;}
+  .floating-badge.right{bottom:25%;right:-8%;}
+  .floating-badge h4{font-size:1.2rem;color:var(--gold);font-weight:700;}
+  .floating-badge p{font-size:0.7rem;color:rgba(255,255,255,0.6);margin-top:2px;}
+
+  /* ── SECTION BASE ── */
+  section{padding:90px 5%;}
+  .container{max-width:1200px;margin:0 auto;}
+  .section-tag{
+    display:inline-block;
+    color:var(--teal-light);
+    font-size:0.75rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;
+    margin-bottom:1rem;
+  }
+  .section-title{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(2rem,4vw,3rem);
+    font-weight:700;line-height:1.2;
+    margin-bottom:1rem;
+  }
+  .section-sub{
+    color:rgba(255,255,255,0.62);
+    line-height:1.8;font-size:1rem;
+    max-width:580px;
+  }
+  .gold-line{
+    width:60px;height:3px;
+    background:linear-gradient(90deg,var(--gold),transparent);
+    margin:1.2rem 0;
+  }
+
+  /* ── TRUST STRIP ── */
+  .trust-strip{
+    background:rgba(14,124,123,0.08);
+    border-top:1px solid rgba(14,124,123,0.2);
+    border-bottom:1px solid rgba(14,124,123,0.2);
+    padding:1.5rem 5%;
+  }
+  .trust-inner{
+    max-width:1200px;margin:0 auto;
+    display:flex;justify-content:center;align-items:center;
+    gap:3rem;flex-wrap:wrap;
+  }
+  .trust-item{
+    display:flex;align-items:center;gap:0.7rem;
+    font-size:0.85rem;color:rgba(255,255,255,0.75);
+    font-weight:500;
+  }
+  .trust-item svg{flex-shrink:0;}
+
+  /* ── HOW IT WORKS ── */
+  .how-section{background:var(--deep);}
+  .steps-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    gap:2rem;margin-top:3rem;
+  }
+  .step-card{
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(201,168,76,0.15);
+    border-radius:12px;padding:2.5rem;
+    transition:border-color 0.3s,transform 0.3s;
+    position:relative;overflow:hidden;
+  }
+  .step-card:hover{border-color:var(--gold);transform:translateY(-4px);}
+  .step-card::before{
+    content:'';position:absolute;top:0;left:0;right:0;height:3px;
+    background:linear-gradient(90deg,var(--teal),var(--gold));
+    opacity:0;transition:opacity 0.3s;
+  }
+  .step-card:hover::before{opacity:1;}
+  .step-num{
+    font-family:'Cormorant Garamond',serif;
+    font-size:4rem;font-weight:700;
+    color:rgba(201,168,76,0.2);
+    line-height:1;margin-bottom:1rem;
+  }
+  .step-icon{
+    width:54px;height:54px;border-radius:10px;
+    background:rgba(14,124,123,0.2);
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:1.2rem;font-size:1.6rem;
+  }
+  .step-card h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.4rem;font-weight:600;margin-bottom:0.8rem;
+  }
+  .step-card p{color:rgba(255,255,255,0.6);font-size:0.92rem;line-height:1.7;}
+
+  /* ── INGREDIENTS ── */
+  .ingredients-section{background:var(--navy);}
+  .ingredients-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    gap:1.5rem;margin-top:3rem;
+  }
+  .ing-card{
+    border:1px solid rgba(255,255,255,0.07);
+    border-radius:12px;padding:1.8rem;
+    background:rgba(255,255,255,0.02);
+    transition:border-color 0.3s,background 0.3s;
+  }
+  .ing-card:hover{
+    border-color:rgba(201,168,76,0.35);
+    background:rgba(201,168,76,0.05);
+  }
+  .ing-emoji{font-size:2rem;margin-bottom:0.8rem;display:block;}
+  .ing-card h4{font-weight:600;font-size:1.05rem;margin-bottom:0.5rem;color:var(--gold-light);}
+  .ing-card p{color:rgba(255,255,255,0.58);font-size:0.88rem;line-height:1.65;}
+
+  /* ── BENEFITS ── */
+  .benefits-section{
+    background:linear-gradient(135deg, var(--deep) 0%, #071a30 100%);
+  }
+  .benefits-layout{
+    display:grid;grid-template-columns:1fr 1fr;
+    gap:4rem;align-items:center;margin-top:3rem;
+  }
+  .benefit-list{display:flex;flex-direction:column;gap:1.2rem;}
+  .benefit-item{
+    display:flex;gap:1rem;align-items:flex-start;
+    padding:1.2rem;border-radius:10px;
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(255,255,255,0.06);
+    transition:border-color 0.3s;
+  }
+  .benefit-item:hover{border-color:var(--teal);}
+  .benefit-icon{
+    width:40px;height:40px;flex-shrink:0;
+    border-radius:8px;background:rgba(14,124,123,0.25);
+    display:flex;align-items:center;justify-content:center;font-size:1.1rem;
+  }
+  .benefit-item h4{font-weight:600;font-size:0.97rem;margin-bottom:0.3rem;}
+  .benefit-item p{color:rgba(255,255,255,0.55);font-size:0.85rem;line-height:1.6;}
+  .benefits-image-side{
+    display:flex;align-items:center;justify-content:center;
+    position:relative;
+  }
+  .circle-bg{
+    width:380px;height:380px;border-radius:50%;
+    background:radial-gradient(circle,rgba(14,124,123,0.15) 0%,transparent 70%);
+    display:flex;align-items:center;justify-content:center;
+    position:relative;
+  }
+  .circle-bg::before{
+    content:'';position:absolute;
+    width:100%;height:100%;border-radius:50%;
+    border:1px dashed rgba(201,168,76,0.2);
+    animation:spin 30s linear infinite;
+  }
+  .eye-icon-big{font-size:9rem;filter:drop-shadow(0 0 40px rgba(14,124,123,0.5));}
+
+  /* ── PRICING ── */
+  .pricing-section{background:var(--navy);}
+  .pricing-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    gap:1.5rem;margin-top:3rem;align-items:start;
+  }
+  .price-card{
+    border:1px solid rgba(255,255,255,0.1);
+    border-radius:16px;overflow:hidden;
+    background:rgba(255,255,255,0.03);
+    transition:transform 0.3s,border-color 0.3s;
+    position:relative;
+  }
+  .price-card:hover{transform:translateY(-6px);}
+  .price-card.popular{
+    border-color:var(--gold);
+    background:rgba(201,168,76,0.06);
+    transform:scale(1.03);
+  }
+  .price-card.popular:hover{transform:scale(1.03) translateY(-6px);}
+  .popular-badge{
+    background:linear-gradient(135deg,var(--gold),var(--gold-light));
+    color:var(--navy);
+    font-weight:700;font-size:0.75rem;letter-spacing:1.5px;text-transform:uppercase;
+    text-align:center;padding:0.5rem;
+  }
+  .price-header{padding:2rem;text-align:center;border-bottom:1px solid rgba(255,255,255,0.08);}
+  .bottle-visual{
+    display:flex;justify-content:center;
+    margin-bottom:1rem;gap:4px;
+    min-height:90px;align-items:flex-end;
+  }
+  .pkg-visual{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    min-height:90px;margin-bottom:1rem;
+    position:relative;
+  }
+  .pkg-count{
+    font-family:'Cormorant Garamond',serif;
+    font-size:4.5rem;font-weight:700;
+    line-height:1;
+    background:linear-gradient(135deg,var(--teal-light),var(--gold));
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+    background-clip:text;
+    filter:drop-shadow(0 2px 8px rgba(14,124,123,0.3));
+  }
+  .pkg-label-text{
+    font-size:0.78rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;
+    color:rgba(255,255,255,0.5);margin-top:-4px;
+  }
+  .price-card.popular .pkg-count{
+    background:linear-gradient(135deg,var(--gold),var(--gold-light));
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+    background-clip:text;
+  }
+  .bottle-img{
+    height:80px;width:auto;
+    filter:drop-shadow(0 4px 10px rgba(14,124,123,0.4));
+    transition:transform 0.3s;
+  }
+  .price-card:hover .bottle-img{transform:translateY(-4px);}
+  .price-header h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.3rem;font-weight:600;margin-bottom:0.3rem;
+  }
+  .supply-label{
+    color:rgba(255,255,255,0.5);font-size:0.82rem;margin-bottom:1rem;
+  }
+  .price-big{
+    font-family:'Cormorant Garamond',serif;
+    font-size:3rem;font-weight:700;color:var(--gold);
+    line-height:1;
+  }
+  .price-big span{font-size:1.2rem;vertical-align:top;margin-top:0.5rem;display:inline-block;}
+  .price-per{color:rgba(255,255,255,0.45);font-size:0.78rem;margin-top:0.3rem;}
+  .price-original{
+    text-decoration:line-through;
+    color:rgba(255,255,255,0.3);font-size:0.85rem;margin-top:0.3rem;
+  }
+  .price-body{padding:1.8rem;}
+  .price-features{list-style:none;margin-bottom:1.5rem;}
+  .price-features li{
+    padding:0.5rem 0;
+    border-bottom:1px solid rgba(255,255,255,0.05);
+    font-size:0.87rem;color:rgba(255,255,255,0.7);
+    display:flex;align-items:center;gap:0.6rem;
+  }
+  .price-features li:last-child{border-bottom:none;}
+  .check{color:var(--teal-light);font-size:1rem;}
+  .btn-buy{
+    display:block;text-align:center;
+    background:linear-gradient(135deg,var(--gold),var(--gold-light));
+    color:var(--navy);font-weight:700;
+    padding:0.9rem;border-radius:8px;
+    text-decoration:none;font-size:1rem;
+    transition:transform 0.2s,box-shadow 0.2s;
+    box-shadow:0 4px 15px rgba(201,168,76,0.3);
+  }
+  .btn-buy:hover{transform:translateY(-2px);box-shadow:0 6px 25px rgba(201,168,76,0.45);}
+  .btn-buy.outline{
+    background:transparent;
+    border:1px solid var(--gold);
+    color:var(--gold);
+    box-shadow:none;
+  }
+  .btn-buy.outline:hover{background:rgba(201,168,76,0.1);}
+  .shipping-note{
+    text-align:center;color:rgba(255,255,255,0.45);
+    font-size:0.8rem;margin-top:2rem;
+  }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials-section{background:var(--deep);}
+  .testi-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    gap:1.5rem;margin-top:3rem;
+  }
+  .testi-card{
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(255,255,255,0.07);
+    border-radius:14px;padding:2rem;
+    transition:border-color 0.3s;
+  }
+  .testi-card:hover{border-color:rgba(14,124,123,0.4);}
+  .stars{color:var(--gold);font-size:1rem;letter-spacing:2px;margin-bottom:1rem;}
+  .testi-text{
+    color:rgba(255,255,255,0.72);
+    font-size:0.93rem;line-height:1.75;
+    font-style:italic;
+    margin-bottom:1.5rem;
+  }
+  .testi-author{display:flex;align-items:center;gap:0.8rem;}
+  .testi-avatar{
+    width:42px;height:42px;border-radius:50%;
+    background:linear-gradient(135deg,var(--teal),var(--gold));
+    display:flex;align-items:center;justify-content:center;
+    font-weight:700;font-size:0.9rem;color:var(--navy);
+  }
+  .testi-name{font-weight:600;font-size:0.9rem;}
+  .testi-loc{color:rgba(255,255,255,0.45);font-size:0.78rem;}
+
+  /* ── FAQ ── */
+  .faq-section{background:var(--navy);}
+  .faq-list{margin-top:3rem;max-width:780px;}
+  .faq-item{
+    border-bottom:1px solid rgba(255,255,255,0.08);
+    padding:1.5rem 0;cursor:pointer;
+  }
+  .faq-q{
+    display:flex;justify-content:space-between;align-items:center;
+    font-weight:600;font-size:1rem;color:rgba(255,255,255,0.9);
+    transition:color 0.3s;
+  }
+  .faq-item:hover .faq-q{color:var(--gold);}
+  .faq-arrow{
+    width:24px;height:24px;border-radius:50%;
+    background:rgba(201,168,76,0.15);
+    display:flex;align-items:center;justify-content:center;
+    flex-shrink:0;font-size:0.9rem;
+    transition:transform 0.3s;
+    color:var(--gold);
+  }
+  .faq-item.open .faq-arrow{transform:rotate(180deg);}
+  .faq-a{
+    color:rgba(255,255,255,0.58);
+    font-size:0.92rem;line-height:1.75;
+    max-height:0;overflow:hidden;
+    transition:max-height 0.4s ease,padding 0.3s;
+    padding-top:0;
+  }
+  .faq-item.open .faq-a{max-height:300px;padding-top:0.8rem;}
+
+  /* ── ABOUT ── */
+  .about-section{
+    background:linear-gradient(135deg, #071a30 0%, var(--deep) 100%);
+    scroll-margin-top:70px;
+  }
+  .about-layout{
+    display:grid;grid-template-columns:1fr 1fr;
+    gap:4rem;align-items:center;
+  }
+  .about-text p{color:rgba(255,255,255,0.65);line-height:1.85;margin-bottom:1.2rem;font-size:0.95rem;}
+  .about-cards{
+    display:grid;grid-template-columns:1fr 1fr;gap:1rem;
+  }
+  .about-card{
+    background:rgba(14,124,123,0.12);
+    border:1px solid rgba(14,124,123,0.25);
+    border-radius:10px;padding:1.5rem;
+    text-align:center;
+  }
+  .about-card h4{
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.8rem;color:var(--gold);font-weight:700;
+  }
+  .about-card p{color:rgba(255,255,255,0.55);font-size:0.8rem;margin-top:0.3rem;}
+
+  /* ── GUARANTEE ── */
+  .guarantee-strip{
+    background:rgba(14,124,123,0.1);
+    border:1px solid rgba(14,124,123,0.2);
+    border-radius:16px;
+    padding:2.5rem 3rem;
+    margin:0 auto;max-width:1200px;
+    display:flex;gap:2rem;align-items:center;
+    flex-wrap:wrap;
+  }
+  .guarantee-icon{font-size:4rem;flex-shrink:0;}
+  .guarantee-text h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.8rem;font-weight:700;margin-bottom:0.5rem;
+  }
+  .guarantee-text p{color:rgba(255,255,255,0.65);line-height:1.7;font-size:0.93rem;}
+
+  /* ── CONTACT ── */
+  .contact-section{
+    background:var(--deep);
+    scroll-margin-top:70px;
+  }
+  .contact-layout{
+    display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;
+  }
+  .contact-info p{color:rgba(255,255,255,0.6);line-height:1.8;margin-bottom:1.5rem;}
+  .contact-detail{
+    display:flex;gap:1rem;align-items:flex-start;
+    margin-bottom:1.2rem;
+  }
+  .contact-detail-icon{
+    width:42px;height:42px;border-radius:8px;
+    background:rgba(14,124,123,0.2);
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.1rem;flex-shrink:0;
+  }
+  .contact-detail h4{font-weight:600;font-size:0.9rem;}
+  .contact-detail p{color:rgba(255,255,255,0.55);font-size:0.85rem;margin-top:2px;}
+  .contact-form{
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:14px;padding:2.5rem;
+  }
+  .form-group{margin-bottom:1.2rem;}
+  .form-group label{
+    display:block;font-size:0.83rem;font-weight:500;
+    color:rgba(255,255,255,0.65);margin-bottom:0.5rem;
+  }
+  .form-group input,
+  .form-group textarea{
+    width:100%;background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    border-radius:7px;padding:0.85rem 1rem;
+    color:var(--white);font-size:0.92rem;
+    font-family:'DM Sans',sans-serif;
+    outline:none;transition:border-color 0.3s;
+    resize:none;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus{border-color:var(--teal);}
+  .form-submit{
+    width:100%;padding:0.95rem;
+    background:linear-gradient(135deg,var(--gold),var(--gold-light));
+    color:var(--navy);font-weight:700;font-size:1rem;
+    border:none;border-radius:7px;cursor:pointer;
+    transition:transform 0.2s,box-shadow 0.2s;
+    font-family:'DM Sans',sans-serif;
+  }
+  .form-submit:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(201,168,76,0.35);}
+
+  /* ── FOOTER ── */
+  footer{
+    background:#060f1c;
+    border-top:1px solid rgba(201,168,76,0.15);
+    padding:60px 5% 30px;
+  }
+  .footer-inner{
+    max-width:1200px;margin:0 auto;
+  }
+  .footer-top{
+    display:grid;grid-template-columns:2fr 1fr 1fr 1fr;
+    gap:3rem;margin-bottom:3rem;
+  }
+  .footer-brand .logo{font-size:1.4rem;display:block;margin-bottom:1rem;}
+  .footer-brand p{color:rgba(255,255,255,0.45);font-size:0.85rem;line-height:1.7;}
+  .footer-col h5{
+    color:var(--gold);font-size:0.8rem;font-weight:600;
+    letter-spacing:2px;text-transform:uppercase;
+    margin-bottom:1.2rem;
+  }
+  .footer-col ul{list-style:none;}
+  .footer-col ul li{margin-bottom:0.7rem;}
+  .footer-col ul li a{
+    color:rgba(255,255,255,0.5);text-decoration:none;
+    font-size:0.87rem;transition:color 0.3s;
+  }
+  .footer-col ul li a:hover{color:var(--gold);}
+  .footer-divider{
+    border:none;border-top:1px solid rgba(255,255,255,0.07);
+    margin-bottom:1.5rem;
+  }
+  .footer-bottom{
+    display:flex;justify-content:space-between;align-items:center;
+    flex-wrap:wrap;gap:1rem;
+  }
+  .footer-bottom p{color:rgba(255,255,255,0.3);font-size:0.8rem;}
+  .footer-policies{display:flex;gap:1.5rem;flex-wrap:wrap;}
+  .footer-policies a{
+    color:rgba(255,255,255,0.35);font-size:0.8rem;
+    text-decoration:none;transition:color 0.3s;
+  }
+  .footer-policies a:hover{color:var(--gold);}
+  .disclaimer{
+    color:rgba(255,255,255,0.25);font-size:0.75rem;
+    line-height:1.6;margin-top:1.5rem;
+    padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.05);
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp{
+    from{opacity:0;transform:translateY(24px);}
+    to{opacity:1;transform:translateY(0);}
+  }
+  @keyframes fadeIn{
+    from{opacity:0;}to{opacity:1;}
+  }
+  @keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-16px);}
+  }
+  @keyframes pulse{
+    0%,100%{transform:scale(1);opacity:0.6;}
+    50%{transform:scale(1.08);opacity:1;}
+  }
+  @keyframes spin{
+    from{transform:rotate(0deg);}to{transform:rotate(360deg);}
+  }
+
+  /* ── SCROLL REVEAL ── */
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity 0.7s ease,transform 0.7s ease;}
+  .reveal.visible{opacity:1;transform:none;}
+
+  /* ── RESPONSIVE ── */
+  @media(max-width:900px){
+    .hero-inner,.benefits-layout,.about-layout,.contact-layout{grid-template-columns:1fr;}
+    .steps-grid,.ingredients-grid,.pricing-grid,.testi-grid{grid-template-columns:1fr 1fr;}
+    .footer-top{grid-template-columns:1fr 1fr;}
+    .hero-visual{order:-1;}
+    .floating-badge{display:none;}
+    .price-card.popular{transform:none;}
+  }
+  @media(max-width:600px){
+    .steps-grid,.ingredients-grid,.pricing-grid,.testi-grid{grid-template-columns:1fr;}
+    .footer-top{grid-template-columns:1fr;}
+    .nav-links{display:none;}
+    .nav-links.open{
+      display:flex;flex-direction:column;
+      position:fixed;top:70px;left:0;right:0;
+      background:rgba(10,22,40,0.98);
+      padding:2rem;gap:1.5rem;
+      border-bottom:1px solid var(--border);
+    }
+    .hamburger{display:flex;}
+    .about-cards{grid-template-columns:1fr 1fr;}
+    .hero-stats{flex-wrap:wrap;gap:1.5rem;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav id="top">
+  <div class="logo">Retina<span> Clear</span>™</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#top">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#how-it-works">How It Works</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="https://retinaclar.com/" target="_blank" class="nav-cta">Order Now</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-tag">🏆 #1 Vision Support Formula</div>
+      <h1>See Life<br/>Clearer Than<br/><em>Ever Before</em></h1>
+      <p>Retina Clear™ is a scientifically formulated eye health supplement that nourishes, protects, and restores your vision from within — naturally and effectively.</p>
+      <div class="hero-btns">
+        <a href="https://retinaclar.com/" target="_blank" class="btn-primary">Order Now →</a>
+        <a href="#how-it-works" class="btn-secondary">How It Works</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <h3>60</h3>
+          <p>Day Money-Back<br/>Guarantee</p>
+        </div>
+        <div class="hero-stat">
+          <h3>100%</h3>
+          <p>Natural<br/>Ingredients</p>
+        </div>
+        <div class="hero-stat">
+          <h3>GMP</h3>
+          <p>Certified<br/>Facility</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img class="hero-bottle"
+        src="data:image/png;base64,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"
+        alt="Retina Clear Supplement Bottle"/>
+      <div class="floating-badge left">
+        <h4>60-Day</h4>
+        <p>Money-Back<br/>Guarantee</p>
+      </div>
+      <div class="floating-badge right">
+        <h4>FDA</h4>
+        <p>Registered<br/>Facility</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TRUST STRIP ══ -->
+<div class="trust-strip">
+  <div class="trust-inner">
+    <div class="trust-item">
+      <svg width="22" height="22" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="#0e7c7b" stroke-width="1.5"/><path d="M8 12l3 3 5-5" stroke="#0e7c7b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      FDA-Registered Facility
+    </div>
+    <div class="trust-item">
+      <svg width="22" height="22" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="#0e7c7b" stroke-width="1.5"/><path d="M8 12l3 3 5-5" stroke="#0e7c7b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      GMP Certified
+    </div>
+    <div class="trust-item">
+      <svg width="22" height="22" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="#0e7c7b" stroke-width="1.5"/><path d="M8 12l3 3 5-5" stroke="#0e7c7b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      100% Natural Ingredients
+    </div>
+    <div class="trust-item">
+      <svg width="22" height="22" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="#0e7c7b" stroke-width="1.5"/><path d="M8 12l3 3 5-5" stroke="#0e7c7b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Non-GMO & Gluten-Free
+    </div>
+    <div class="trust-item">
+      <svg width="22" height="22" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="#0e7c7b" stroke-width="1.5"/><path d="M8 12l3 3 5-5" stroke="#0e7c7b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Made in the USA
+    </div>
+  </div>
+</div>
+
+<!-- ══ HOW IT WORKS ══ -->
+<section class="how-section" id="how-it-works">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">The Science</span>
+      <h2 class="section-title">How Retina Clear™<br/>Works for You</h2>
+      <div class="gold-line"></div>
+      <p class="section-sub">Retina Clear™ delivers a targeted blend of nutrients to your eye cells, working at the cellular level to restore, protect, and strengthen your vision naturally.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card reveal">
+        <div class="step-num">01</div>
+        <div class="step-icon">👁️</div>
+        <h3>Nourishes Retinal Cells</h3>
+        <p>Essential nutrients including Lutein, Zeaxanthin, and Vitamin A are delivered directly to photoreceptor cells in the retina, restoring optimal function and supporting sharp visual signals to the brain.</p>
+      </div>
+      <div class="step-card reveal">
+        <div class="step-num">02</div>
+        <div class="step-icon">🛡️</div>
+        <h3>Fights Oxidative Stress</h3>
+        <p>Powerful antioxidants like Bilberry Extract, Quercetin, and Vitamin C neutralize free radicals that damage delicate eye tissues — protecting the macula, lens, and cornea from accelerated aging.</p>
+      </div>
+      <div class="step-card reveal">
+        <div class="step-num">03</div>
+        <div class="step-icon">🩸</div>
+        <h3>Boosts Ocular Circulation</h3>
+        <p>By improving blood flow to the eyes, Retina Clear™ ensures that vital oxygen and nutrients reach the optic nerve and retina continuously, supporting long-term visual health and clarity.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ INGREDIENTS ══ -->
+<section class="ingredients-section" id="ingredients">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">Formula</span>
+      <h2 class="section-title">Clinically-Studied<br/>Ingredients</h2>
+      <div class="gold-line"></div>
+      <p class="section-sub">Every capsule of Retina Clear™ is packed with a precision blend of natural compounds backed by scientific research for optimal eye health.</p>
+    </div>
+    <div class="ingredients-grid">
+      <div class="ing-card reveal">
+        <span class="ing-emoji">🌿</span>
+        <h4>Lutein</h4>
+        <p>A powerful carotenoid found in the macula that filters harmful blue light, protects photoreceptor cells, and maintains central vision clarity. Clinically linked to reduced risk of macular degeneration.</p>
+      </div>
+      <div class="ing-card reveal">
+        <span class="ing-emoji">🔶</span>
+        <h4>Zeaxanthin</h4>
+        <p>Works synergistically with Lutein to form the macular pigment — your eye's natural shield against UV and blue light damage. Enhances contrast sensitivity and visual sharpness.</p>
+      </div>
+      <div class="ing-card reveal">
+        <span class="ing-emoji">🫐</span>
+        <h4>Bilberry Extract</h4>
+        <p>Rich in anthocyanins that strengthen capillaries in the retina, improve night vision, and reduce eye fatigue. Clinically shown to enhance blood flow to ocular tissues.</p>
+      </div>
+      <div class="ing-card reveal">
+        <span class="ing-emoji">🍊</span>
+        <h4>Quercetin</h4>
+        <p>An antioxidant flavonoid that regenerates eye cells, combats inflammation, and improves circulation to the optic nerve. Helps protect against lens clouding and oxidative damage.</p>
+      </div>
+      <div class="ing-card reveal">
+        <span class="ing-emoji">🥕</span>
+        <h4>Vitamin A (Beta-Carotene)</h4>
+        <p>Essential for producing rhodopsin — the pigment that enables night vision. Maintains corneal integrity and reverses early-stage deficiency symptoms that cause vision decline.</p>
+      </div>
+      <div class="ing-card reveal">
+        <span class="ing-emoji">🍋</span>
+        <h4>Vitamin C & Zinc</h4>
+        <p>Together these nutrients significantly reduce oxidative stress in the eye. Zinc also supports the transport of Vitamin A to the retina and helps maintain the structural integrity of retinal tissue.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ BENEFITS ══ -->
+<section class="benefits-section" id="benefits">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">Benefits</span>
+      <h2 class="section-title">What You'll<br/>Experience</h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="benefits-layout">
+      <div class="benefit-list">
+        <div class="benefit-item reveal">
+          <div class="benefit-icon">✨</div>
+          <div>
+            <h4>Sharper, Clearer Vision</h4>
+            <p>Nourishes the retina and macula to deliver noticeably crisper and brighter visual clarity for everyday tasks.</p>
+          </div>
+        </div>
+        <div class="benefit-item reveal">
+          <div class="benefit-icon">💻</div>
+          <div>
+            <h4>Reduced Digital Eye Strain</h4>
+            <p>Shields your eyes from blue light damage caused by screens — less fatigue, dryness, and discomfort at the end of the day.</p>
+          </div>
+        </div>
+        <div class="benefit-item reveal">
+          <div class="benefit-icon">🌙</div>
+          <div>
+            <h4>Enhanced Night Vision</h4>
+            <p>Bilberry and Vitamin A support rhodopsin production, making night driving and low-light vision significantly better.</p>
+          </div>
+        </div>
+        <div class="benefit-item reveal">
+          <div class="benefit-icon">🛡️</div>
+          <div>
+            <h4>Long-Term Eye Protection</h4>
+            <p>Antioxidant-rich formula defends against age-related macular degeneration, cataracts, and retinal cell deterioration.</p>
+          </div>
+        </div>
+        <div class="benefit-item reveal">
+          <div class="benefit-icon">💧</div>
+          <div>
+            <h4>Improved Eye Moisture & Comfort</h4>
+            <p>Supports healthy tear balance and reduces dryness for lasting comfort throughout your entire day.</p>
+          </div>
+        </div>
+        <div class="benefit-item reveal">
+          <div class="benefit-icon">🎯</div>
+          <div>
+            <h4>Better Focus & Contrast</h4>
+            <p>Enhances contrast sensitivity and focus so you can read faster, see fine details, and feel more visually confident.</p>
+          </div>
+        </div>
+      </div>
+      <div class="benefits-image-side reveal">
+        <div class="circle-bg">
+          <span class="eye-icon-big">👁</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PRICING ══ -->
+<section class="pricing-section" id="pricing">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <span class="section-tag">Packages</span>
+      <h2 class="section-title">Choose Your Supply</h2>
+      <div class="gold-line" style="margin:1rem auto;"></div>
+      <p class="section-sub" style="margin:0 auto;">Every purchase of 3 or 6 bottles includes free USA shipping. Stock up and save — consistency is the key to optimal results.</p>
+    </div>
+
+    <div class="pricing-grid">
+
+      <!-- 1 Bottle -->
+      <div class="price-card reveal">
+        <div class="price-header">
+          <div class="pkg-visual">
+            <div class="pkg-count">1</div>
+            <div class="pkg-label-text">Bottle</div>
+          </div>
+          <h3>Starter Pack</h3>
+          <p class="supply-label">1 Bottle — 30-Day Supply</p>
+          <div class="price-big"><span>$</span>69</div>
+          <p class="price-per">per bottle</p>
+          <p class="price-original">Regular: $99</p>
+        </div>
+        <div class="price-body">
+          <ul class="price-features">
+            <li><span class="check">✓</span> 60 Capsules per Bottle</li>
+            <li><span class="check">✓</span> 30-Day Supply</li>
+            <li><span class="check">✓</span> 60-Day Money-Back Guarantee</li>
+            <li><span class="check">✓</span> One-Time Payment, No Subscription</li>
+            <li><span class="check">✓</span> Standard Shipping</li>
+          </ul>
+          <a href="https://retinaclar.com/" target="_blank" class="btn-buy outline">Shop Now</a>
+        </div>
+      </div>
+
+      <!-- 3 Bottles (Popular) -->
+      <div class="price-card popular reveal">
+        <div class="popular-badge">⭐ Most Popular</div>
+        <div class="price-header">
+          <div class="pkg-visual">
+            <div class="pkg-count">3</div>
+            <div class="pkg-label-text">Bottles</div>
+          </div>
+          <h3>3-Bottle Pack</h3>
+          <p class="supply-label">3 Bottles — 90-Day Supply</p>
+          <div class="price-big"><span>$</span>59</div>
+          <p class="price-per">per bottle — Save $120</p>
+          <p class="price-original">Regular: $297</p>
+        </div>
+        <div class="price-body">
+          <ul class="price-features">
+            <li><span class="check">✓</span> 3 × 60 Capsules</li>
+            <li><span class="check">✓</span> 90-Day Supply</li>
+            <li><span class="check">✓</span> 60-Day Money-Back Guarantee</li>
+            <li><span class="check">✓</span> One-Time Payment, No Subscription</li>
+            <li><span class="check">✓</span> FREE USA Shipping</li>
+          </ul>
+          <a href="https://retinaclar.com/" target="_blank" class="btn-buy">Order Now</a>
+        </div>
+      </div>
+
+      <!-- 6 Bottles (Best Value) -->
+      <div class="price-card reveal">
+        <div class="price-header">
+          <div class="pkg-visual">
+            <div class="pkg-count">6</div>
+            <div class="pkg-label-text">Bottles</div>
+          </div>
+          <h3>Best Value Pack</h3>
+          <p class="supply-label">6 Bottles — 180-Day Supply</p>
+          <div class="price-big"><span>$</span>49</div>
+          <p class="price-per">per bottle — Save $300</p>
+          <p class="price-original">Regular: $594</p>
+        </div>
+        <div class="price-body">
+          <ul class="price-features">
+            <li><span class="check">✓</span> 6 × 60 Capsules</li>
+            <li><span class="check">✓</span> 180-Day Supply</li>
+            <li><span class="check">✓</span> 60-Day Money-Back Guarantee</li>
+            <li><span class="check">✓</span> One-Time Payment, No Subscription</li>
+            <li><span class="check">✓</span> FREE USA Shipping</li>
+            <li><span class="check">✓</span> 2 FREE Bonus Gifts</li>
+          </ul>
+          <a href="https://retinaclar.com/" target="_blank" class="btn-buy">Order Now</a>
+        </div>
+      </div>
+    </div>
+
+    <p class="shipping-note reveal">🔒 Secure Checkout · 60-Day Money-Back Guarantee · No Subscription · Free Shipping on 3 or 6 Bottle Orders</p>
+  </div>
+</section>
+
+<!-- ══ GUARANTEE STRIP ══ -->
+<section style="padding:60px 5%;background:var(--deep);">
+  <div class="guarantee-strip reveal">
+    <div class="guarantee-icon">🛡️</div>
+    <div class="guarantee-text">
+      <h3>60-Day Money-Back Guarantee</h3>
+      <p>We're so confident in Retina Clear™ that every single bottle comes with our personal, 100% money-back guarantee. If you're not completely satisfied with your results — for any reason — simply return your bottles (even if empty) within 60 days for a full refund, no questions asked. You have absolutely nothing to lose.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS ══ -->
+<section class="testimonials-section" id="reviews">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <span class="section-tag">Real Results</span>
+      <h2 class="section-title">What Our Customers Say</h2>
+      <div class="gold-line" style="margin:1rem auto;"></div>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"I've been using Retina Clear for about two months, and I already notice a difference. My eyes feel less strained after long hours on the computer, and my vision seems sharper. I feel more comfortable reading and driving at night."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">MR</div>
+          <div>
+            <div class="testi-name">Michael R.</div>
+            <div class="testi-loc">Verified Buyer · Texas, USA</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"As a 65-year-old, I was skeptical about supplements. But Retina Clear proved me wrong. My night vision has improved, colors look more vibrant, and my ophthalmologist was impressed with my eye health at my last check-up."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">SD</div>
+          <div>
+            <div class="testi-name">Sandra D.</div>
+            <div class="testi-loc">Verified Buyer · Florida, USA</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"Best investment in my health! My dry eyes are gone, I can focus better, and I feel confident about maintaining my vision as I age. The 6-bottle package was absolutely worth every penny. Will not stop using this!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">JK</div>
+          <div>
+            <div class="testi-name">James K.</div>
+            <div class="testi-loc">Verified Buyer · California, USA</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ABOUT ══ -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="about-layout">
+      <div class="about-text reveal">
+        <span class="section-tag">About</span>
+        <h2 class="section-title">About Retina Clear™</h2>
+        <div class="gold-line"></div>
+        <p>Retina Clear™ is a premium, science-backed vision support supplement developed by leading ophthalmologists and nutritional scientists. Years of research went into creating this formula — combining the most powerful natural ingredients known to support optimal eye health at the cellular level.</p>
+        <p>Unlike ordinary eye supplements, Retina Clear™ addresses the root causes of vision decline: oxidative stress, nutrient deficiencies, poor ocular circulation, and age-related damage. Our proprietary blend delivers comprehensive support for retinal health, lens clarity, and eye moisture balance.</p>
+        <p>Manufactured in an FDA-registered, GMP-certified facility in the USA, Retina Clear™ is 100% natural, non-GMO, gluten-free, and free from harmful additives. Every batch is tested to meet the highest standards of purity and potency.</p>
+        <a href="https://retinaclar.com/" target="_blank" class="btn-primary" style="margin-top:0.5rem;display:inline-block;">Visit Official Website</a>
+      </div>
+      <div class="about-cards reveal">
+        <div class="about-card">
+          <h4>100%</h4>
+          <p>Natural Ingredients</p>
+        </div>
+        <div class="about-card">
+          <h4>USA</h4>
+          <p>Manufactured</p>
+        </div>
+        <div class="about-card">
+          <h4>GMP</h4>
+          <p>Certified Facility</p>
+        </div>
+        <div class="about-card">
+          <h4>60-Day</h4>
+          <p>Money-Back Guarantee</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAQ ══ -->
+<section class="faq-section" id="faq">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">FAQ</span>
+      <h2 class="section-title">Frequently Asked<br/>Questions</h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal" onclick="toggleFaq(this)">
+        <div class="faq-q">How do I take Retina Clear™? <div class="faq-arrow">▼</div></div>
+        <div class="faq-a">Take 2 capsules daily with a full glass of water, preferably with a meal to improve absorption. Consistent daily use is the key to experiencing optimal results. Most users notice improvements within 4–6 weeks of regular use.</div>
+      </div>
+      <div class="faq-item reveal" onclick="toggleFaq(this)">
+        <div class="faq-q">Is there a subscription or recurring charge? <div class="faq-arrow">▼</div></div>
+        <div class="faq-a">No. Your order today is a one-time payment with no auto-ship, subscriptions, or hidden charges. You pay once at checkout — that's it.</div>
+      </div>
+      <div class="faq-item reveal" onclick="toggleFaq(this)">
+        <div class="faq-q">What is the money-back guarantee policy? <div class="faq-arrow">▼</div></div>
+        <div class="faq-a">Retina Clear™ comes with a 60-day money-back guarantee. If you're not satisfied for any reason, simply return your bottles — even if empty — within 60 days of purchase for a full refund. No questions asked.</div>
+      </div>
+      <div class="faq-item reveal" onclick="toggleFaq(this)">
+        <div class="faq-q">Are there any side effects? <div class="faq-arrow">▼</div></div>
+        <div class="faq-a">Retina Clear™ is made from 100% natural ingredients and is generally well-tolerated by most adults. Most users experience no side effects. However, if you have a pre-existing medical condition or are taking medications, we recommend consulting with your healthcare provider before starting any new supplement.</div>
+      </div>
+      <div class="faq-item reveal" onclick="toggleFaq(this)">
+        <div class="faq-q">How long before I see results? <div class="faq-arrow">▼</div></div>
+        <div class="faq-a">Results vary depending on individual factors such as age, severity of vision issues, and overall health. Many users report improvements in eye comfort and reduced fatigue within 2–4 weeks. For full benefits including enhanced clarity and long-term protection, we recommend the 3 or 6 bottle package for consistent 90–180 day use.</div>
+      </div>
+      <div class="faq-item reveal" onclick="toggleFaq(this)">
+        <div class="faq-q">Where can I buy Retina Clear™? <div class="faq-arrow">▼</div></div>
+        <div class="faq-a">Retina Clear™ is available exclusively through the official website at retinaclar.com. Ordering directly ensures you receive authentic product, the best prices, free shipping on multi-bottle orders, and full access to the money-back guarantee.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="contact-layout">
+      <div class="contact-info reveal">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="gold-line"></div>
+        <p>Have questions about Retina Clear™, your order, or our ingredients? Our customer support team is here to help you every step of the way.</p>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📧</div>
+          <div>
+            <h4>Email Support</h4>
+            <p>support@retinaclar.com</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">🌐</div>
+          <div>
+            <h4>Official Website</h4>
+            <p>retinaclar.com</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">🚚</div>
+          <div>
+            <h4>Free Shipping</h4>
+            <p>Available on 3 and 6 bottle orders across the USA</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form reveal">
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;margin-bottom:1.5rem;">Send Us a Message</h3>
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="John Doe"/>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="you@example.com"/>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" placeholder="Order inquiry, product question…"/>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea rows="4" placeholder="Tell us how we can help…"></textarea>
+        </div>
+        <button class="form-submit" onclick="alert('Thank you! Your message has been received. We will get back to you shortly.')">Send Message</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo">Retina<span style="color:#fff"> Clear</span>™</span>
+        <p>Retina Clear™ is a premium vision support supplement formulated to nourish, protect, and restore eye health naturally. Manufactured in the USA in an FDA-registered, GMP-certified facility.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navigation</h5>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#ingredients">Ingredients</a></li>
+          <li><a href="#benefits">Benefits</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Policies</h5>
+        <ul>
+          <li><a href="https://retinaclar.com/" target="_blank">Privacy Policy</a></li>
+          <li><a href="https://retinaclar.com/" target="_blank">Terms of Service</a></li>
+          <li><a href="https://retinaclar.com/" target="_blank">Refund Policy</a></li>
+          <li><a href="https://retinaclar.com/" target="_blank">Shipping Policy</a></li>
+          <li><a href="https://retinaclar.com/" target="_blank">Cookie Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="https://retinaclar.com/" target="_blank">Order Now</a></li>
+          <li><a href="https://retinaclar.com/" target="_blank">Track Order</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="footer-divider"/>
+    <div class="footer-bottom">
+      <p>© 2025 Retina Clear™. All rights reserved.</p>
+      <div class="footer-policies">
+        <a href="https://retinaclar.com/" target="_blank">Privacy Policy</a>
+        <a href="https://retinaclar.com/" target="_blank">Terms of Use</a>
+        <a href="https://retinaclar.com/" target="_blank">Refund Policy</a>
+        <a href="https://retinaclar.com/" target="_blank">Contact</a>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <strong>Disclaimer:</strong> These statements have not been evaluated by the Food and Drug Administration. Retina Clear™ is not intended to diagnose, treat, cure, or prevent any disease. Results may vary from person to person. Individual results are not guaranteed and may depend on age, overall health, and consistent usage. Always consult a licensed healthcare professional before beginning any new supplement or making changes to your diet or health routine. The information on this page is for informational purposes only and should not replace professional medical advice.
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Nav toggle
+  function toggleNav(){
+    document.getElementById('navLinks').classList.toggle('open');
+  }
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target);}
+    });
+  },{threshold:0.12});
+  revealEls.forEach(el=>observer.observe(el));
+
+  // FAQ toggle
+  function toggleFaq(item){
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));
+    if(!isOpen) item.classList.add('open');
+  }
+
+  // Smooth scroll nav close
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click',()=>{
+      document.getElementById('navLinks').classList.remove('open');
+    });
+  });
+</script>
+</body>
+</html>
